@@ -26,7 +26,7 @@ Manage multiple Muse accounts from one Android app, and make your accounts work 
 
 ## Install
 
-1. Unduh `Multi-agent-1.4.6-rast.15.apk` dari repo ini. / Download the APK from this repo.
+1. Unduh `APK di halaman Releases` dari repo ini. / Download the APK from this repo.
 2. Verifikasi sidik jari file dengan `SHA256SUMS.txt`. / Verify the file fingerprint against `SHA256SUMS.txt`.
 3. Install di Android. Untuk update berikutnya, install menimpa, jangan uninstall, supaya sesi login tetap awet. / Install on Android. For later updates, install over the old version, do not uninstall, so your login sessions stay.
 

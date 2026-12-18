@@ -4,3 +4,5 @@
 keystore.properties
 .tokens.json
 *redeem-codes*
+
+*.apk
