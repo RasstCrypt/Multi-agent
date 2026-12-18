@@ -1,0 +1,6 @@
+.DS_Store
+*.keystore
+*.jks
+keystore.properties
+.tokens.json
+*redeem-codes*
