@@ -1,4 +1,4 @@
-# Panduan Tester — Multi-agent 1.4.6-rast.15
+# Panduan Tester — Multi-agent 1.4.6-rast.16
 
 Terima kasih sudah mau menguji. Ini build **tester terbatas**, bukan rilis
 jualan final. Laporkan apa adanya, termasuk yang gagal.
@@ -15,7 +15,7 @@ jualan final. Laporkan apa adanya, termasuk yang gagal.
 ## Install
 
 1. Unduh APK dari halaman **Releases** repo ini
-   (`Multi-agent-1.4.6-rast.15.apk`, sekitar 1,8 MB).
+   (`Multi-agent-1.4.6-rast.16.apk`, sekitar 1,8 MB).
 2. Cocokkan sidik jari file dengan `SHA256SUMS.txt` bila bisa.
 3. Install di Android. Android mungkin menampilkan peringatan aplikasi dari
    luar Play Store — itu wajar untuk build tester ini.
@@ -80,7 +80,7 @@ Centang tiap langkah: lolos / gagal / tidak dicoba, plus catatan singkat.
 Kirim ke pemberi build ini (bukan ke publik), satu laporan per bug:
 
 ```
-Versi aplikasi: 1.4.6-rast.15
+Versi aplikasi: 1.4.6-rast.16
 HP + versi Android:
 Jaringan: Wi-Fi / operator (nama), VPN on/off
 Langkah yang dicoba: (nomor langkah di atas)
