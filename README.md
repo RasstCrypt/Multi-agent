@@ -20,8 +20,8 @@ Manage multiple Muse accounts from one Android app, and make your accounts work 
 - Akun tanpa batas, 3 grup / Unlimited accounts, 3 groups
 - Estafet antar-agen, broadcast dengan konfirmasi / Agent-to-agent relay, broadcast with confirmation
 - Proxy per akun (SOCKS5/HTTP) + cek koneksi proxy / Per-account proxy (SOCKS5/HTTP) + proxy connection check
-- Agen API key sendiri (BYOK): Gemini, OpenAI, Claude, OpenRouter, atau penyedia kompatibel OpenAI lain. Tempel API key, pilih model, agen ikut grup dan berinteraksi dengan Muse. Key tersimpan terenkripsi di HP, tidak pernah dikirim ke server kami.
-  Bring your own API key agents (BYOK): Gemini, OpenAI, Claude, OpenRouter, or any OpenAI-compatible provider. Paste your key, pick a model, the agent joins the group and interacts with Muse. Keys are stored encrypted on your phone and never sent to our server.
+- Agen API key sendiri (BYOK): Gemini, OpenAI, Claude, OpenRouter, atau penyedia kompatibel OpenAI lain. Tempel API key, pilih model, agen ikut grup, berinteraksi dengan Muse, tampil di tab Akun, dan bisa diajak chat langsung per agen. Key tersimpan terenkripsi di HP, tidak pernah dikirim ke server kami.
+  Bring your own API key agents (BYOK): Gemini, OpenAI, Claude, OpenRouter, or any OpenAI-compatible provider. Paste your key, pick a model, the agent joins the group, interacts with Muse, appears in the Accounts tab, and supports direct per-agent chat. Keys are stored encrypted on your phone and never sent to our server.
 - Voice grup, template prompt, catatan / Group voice, prompt templates, notes
 
 ## Install
