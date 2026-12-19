@@ -26,7 +26,7 @@ Manage multiple Muse accounts from one Android app, and make your accounts work 
 
 ## Install
 
-1. Unduh `APK di halaman Releases` dari repo ini. / Download the APK from this repo.
+1. Unduh APK dari halaman **Releases** repo ini. / Download the APK from this repo's **Releases** page.
 2. Verifikasi sidik jari file dengan `SHA256SUMS.txt`. / Verify the file fingerprint against `SHA256SUMS.txt`.
 3. Install di Android. Untuk update berikutnya, install menimpa, jangan uninstall, supaya sesi login tetap awet. / Install on Android. For later updates, install over the old version, do not uninstall, so your login sessions stay.
 
@@ -51,6 +51,8 @@ Buy a redeem code from the seller, enter it in the app, Pro activates and your g
 
 ## Lisensi / License
 
-Fork dari [peraja/muse-multi](https://github.com/peraja/muse-multi), berlisensi MIT. Lihat `LICENSE`.
+Lisensi produk milik RasstCrypt, semua hak dilindungi. Sebagian berasal dari fork [peraja/muse-multi](https://github.com/peraja/muse-multi) dengan atribusi MIT. Lihat `LICENSE`.
 
-Forked from [peraja/muse-multi](https://github.com/peraja/muse-multi), MIT licensed. See `LICENSE`.
+Proprietary license owned by RasstCrypt, all rights reserved. Portions derived from a fork of [peraja/muse-multi](https://github.com/peraja/muse-multi) with MIT attribution. See `LICENSE`.
+
+Tester: lihat [TESTER.md](TESTER.md) untuk panduan uji build tester.
