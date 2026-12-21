@@ -1,4 +1,4 @@
-# Panduan Tester — Multi-agent 1.4.6-rast.17
+# Panduan Tester — Multi-agent 1.4.6-rast.18
 
 Terima kasih sudah mau menguji. Ini build **tester terbatas**, bukan rilis
 jualan final. Laporkan apa adanya, termasuk yang gagal.
@@ -15,7 +15,7 @@ jualan final. Laporkan apa adanya, termasuk yang gagal.
 ## Install
 
 1. Unduh APK dari halaman **Releases** repo ini
-   (`Multi-agent-1.4.6-rast.17.apk`, sekitar 1,8 MB).
+   (`Multi-agent-1.4.6-rast.18.apk`, sekitar 1,8 MB).
 2. Cocokkan sidik jari file dengan `SHA256SUMS.txt` bila bisa.
 3. Install di Android. Android mungkin menampilkan peringatan aplikasi dari
    luar Play Store — itu wajar untuk build tester ini.
@@ -24,12 +24,12 @@ jualan final. Laporkan apa adanya, termasuk yang gagal.
    Pengecualian hanya bila langkah uji di bawah memang memintamu clean
    install, dan itu pun pakai perangkat/akun dummy.
 
-## Baru di rast.17
+## Baru di rast.18
 
-Perbaikan teks input tidak kelihatan sebelum kirim: warna teks,
-placeholder, dan seleksi teks di semua kotak input sekarang kontras di
-mode terang dan gelap. Tolong uji khusus: ketik di chat langsung agen
-API, grup, dan form lain, lalu blok/seleksi teksnya.
+Perbaikan force close rast.17 saat membuka tambah akun dan pengaturan.
+Update dari rast.17 bersifat wajib. Tolong uji khusus: buka tambah akun,
+pengaturan, chat langsung agen API, dan grup; ketik serta blok teksnya di
+mode terang dan gelap. Aplikasi tidak boleh tertutup sendiri.
 
 ## Langkah uji wajib
 
@@ -87,7 +87,7 @@ Centang tiap langkah: lolos / gagal / tidak dicoba, plus catatan singkat.
 Kirim ke pemberi build ini (bukan ke publik), satu laporan per bug:
 
 ```
-Versi aplikasi: 1.4.6-rast.17
+Versi aplikasi: 1.4.6-rast.18
 HP + versi Android:
 Jaringan: Wi-Fi / operator (nama), VPN on/off
 Langkah yang dicoba: (nomor langkah di atas)
